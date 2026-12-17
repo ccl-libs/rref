@@ -24,7 +24,7 @@ For more examples and API documentation, see [Usage Documentation](docs/usage.md
 
 ## Manual Integration
 
-Download [rref.h](https://github.com/DanielArndt0/rref/blob/main/include/rref.h) from the repository and add it to your project's include directory.
+Download [rref.h](https://github.com/ccl-libs/rref/blob/main/include/rref.h) from the repository and add it to your project's include directory.
 
 Include the header using `#include "rref.h"`. No separate compilation is required.
 
@@ -39,7 +39,7 @@ include(FetchContent)
 
 FetchContent_Declare(
     rref
-    GIT_REPOSITORY https://github.com/DanielArndt0/rref.git
+    GIT_REPOSITORY https://github.com/ccl-libs/rref.git
     GIT_TAG v1.0.0
 )
 
